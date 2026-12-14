@@ -32,4 +32,5 @@
 
 ## Smoke test YOLO
 ```bash
-yolo detect predict model=yolo11n.pt source='[https://ultralytics.com/images/bus.jpg](https://ultralytics.com/images/bus.jpg)' conf=0.25
+yolo detect predict model=yolo11n.pt source='https://ultralytics.com/images/bus.jpg' conf=0.25
+```
