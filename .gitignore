@@ -8,7 +8,14 @@ __pycache__/
 
 runs/
 models/
-datasets/
+# Datasets are tracked by DVC, not Git
+/datasets/construction-ppe/
+/datasets/construction-ppe-small/
+/datasets/coco_sample/
+/datasets/coco_yolo*/
+
+# Smoke test downloaded image
+bus.jpg
 data/raw/
 data/processed/
 

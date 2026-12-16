@@ -1,0 +1,6 @@
+outs:
+- md5: 8a9077a73caab233c1d6db2b0b275f1c.dir
+  size: 101585352
+  nfiles: 321
+  hash: md5
+  path: construction-ppe-small
