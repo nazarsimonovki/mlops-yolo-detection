@@ -4,3 +4,6 @@
 
 # YOLO label cache files
 *.cache
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
